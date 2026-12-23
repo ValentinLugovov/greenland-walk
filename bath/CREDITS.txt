@@ -1,0 +1,4 @@
+Poly Haven CC0 https://polyhaven.com/license
+Marble 01 — Rob Tuytel https://polyhaven.com/a/marble_01
+Oak Veneer 01 — Jenelle van Heerden https://polyhaven.com/a/oak_veneer_01
+2K JPG diffuse, OpenGL normal, roughness.

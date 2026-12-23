@@ -1,0 +1,6 @@
+Poly Haven CC0 https://polyhaven.com/license
+1K JPG diffuse / OpenGL normal / roughness
+https://polyhaven.com/a/laminate_floor_02 — Charlotte Baglioni, Dario Barresi
+https://polyhaven.com/a/rough_linen — colormass, Rico Cilliers
+https://polyhaven.com/a/white_plaster_02 — Rob Tuytel
+Oak and stone credits in ../bath/CREDITS.txt
